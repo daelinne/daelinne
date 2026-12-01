@@ -16,17 +16,19 @@ Pregúntame sobre: **Soporte técnico, redes y macros de Excel**.
 -*Correo:** melanymtz02011503@gmail.com
 - *LinkedIn:** [Mi perfil](https://github.com/daelinne/daelinne/edit/main/README.md)
 
+#hola soy (daelinne)
+
 <h2 align="center">
  <abc>
-  <br> I'm daelinne martinez, Frontend Web Developer :computer:<br>
+  <br> I'm Juan Perez, Frontend Web Developer :computer:<br>
   <br>
     <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coder GIF" width="500" align="center">
  </abc>
 </h2> 
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=daelinne=dracula&include_all_commits=true&count_private=true"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=daelinne=compact&langs_count=12&theme=dracula"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=luispantoja1102&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=luispantoja1102&layout=compact&langs_count=12&theme=dracula"/>
 </div>
 
 <hr>
@@ -50,3 +52,4 @@ Pregúntame sobre: **Soporte técnico, redes y macros de Excel**.
     <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a>
     <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> 
 </p>
+
